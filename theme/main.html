@@ -24,13 +24,12 @@
       {% if page and page.is_homepage %}
       <section class="console" aria-labelledby="console-title" hidden>
         <h2 id="console-title">A little console</h2>
-        <p id="console-hint">Curious? Type <code>help</code> to explore.</p>
+        <p id="console-hint">Type <code>help</code> and press Enter to explore.</p>
         <div class="console-screen">
           <div class="console-output" role="log" aria-label="Console output" aria-live="polite" aria-relevant="additions" tabindex="0"></div>
           <form class="console-form">
             <label for="console-command"><span aria-hidden="true">&gt;</span><span class="visually-hidden">Command</span></label>
             <input id="console-command" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="120" aria-describedby="console-hint">
-            <button type="submit">Run</button>
           </form>
         </div>
       </section>

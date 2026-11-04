@@ -36,6 +36,7 @@
       parent.append(link);
     }],
     ['offhours', parent => text(parent, 'Away from the keyboard: chess, road cycling, mountain unicycling, and juggling. Yes, mountain unicycling.')],
+    ['mocha', parent => text(parent, 'Meet Mocha, our black pug. You found the four-legged member of the family.')],
   ]);
 
   form.addEventListener('submit', event => {
