@@ -12,14 +12,31 @@
   <a class="skip-link" href="#content">Skip to content</a>
   <div class="shell">
     <header>
-      <a class="wordmark" href="{{ nav.homepage.url | url }}" aria-label="Tim Bouma home">trbouma:~<span aria-hidden="true">$</span></a>
+      <a class="wordmark" href="{{ nav.homepage.url | url }}" aria-label="Tim Bouma home">Tim Bouma</a>
       <nav aria-label="Main navigation">
         <a href="{{ nav.homepage.url | url }}#about">About</a>
+        <a href="{{ nav.homepage.url | url }}#experience">Experience</a>
         <a href="{{ nav.homepage.url | url }}#work-notes">Work &amp; notes</a>
         <a href="{{ nav.homepage.url | url }}#elsewhere">Elsewhere</a>
       </nav>
     </header>
-    <main id="content" tabindex="-1">{% block content %}{{ page.content }}{% endblock %}</main>
+    <main id="content" tabindex="-1">{% block content %}{{ page.content }}{% endblock %}
+      {% if page and page.is_homepage %}
+      <section class="console" aria-labelledby="console-title" hidden>
+        <h2 id="console-title">A little console</h2>
+        <p id="console-hint">Curious? Type <code>help</code> to explore.</p>
+        <div class="console-screen">
+          <div class="console-output" role="log" aria-label="Console output" aria-live="polite" aria-relevant="additions" tabindex="0"></div>
+          <form class="console-form">
+            <label for="console-command"><span aria-hidden="true">&gt;</span><span class="visually-hidden">Command</span></label>
+            <input id="console-command" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="120" aria-describedby="console-hint">
+            <button type="submit">Run</button>
+          </form>
+        </div>
+      </section>
+      <script src="{{ 'javascripts/console.js' | url }}" defer></script>
+      {% endif %}
+    </main>
     <footer><span>{{ config.site_name | e }}</span><span>Built with <a href="https://www.mkdocs.org/">MkDocs</a> · <a href="{{ config.repo_url | e }}">Source</a></span></footer>
   </div>
 </body>

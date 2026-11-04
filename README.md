@@ -1,6 +1,6 @@
 # Tim Bouma · personal website
 
-A small personal homepage built with MkDocs, Markdown, and a lightweight local theme. No external fonts, JavaScript, or analytics. The published project URL will be **https://trbouma.github.io/trbouma-web/**.
+A small personal homepage built with MkDocs, Markdown, and a lightweight local theme. No external fonts or analytics. A small, dependency-free JavaScript console offers an optional way to explore the homepage. The published project URL will be **https://trbouma.github.io/trbouma-web/**.
 
 ## Preview locally
 
@@ -57,3 +57,13 @@ Only the deployment job receives Pages and OIDC write permissions. If it reports
 The workflow uses the current official Actions major releases. Review release notes when updating them.
 
 References: [MkDocs configuration](https://www.mkdocs.org/user-guide/configuration/) · [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+## Homepage console
+
+The optional console lives at the bottom of the homepage. It supports `help`,
+`about`, `work`, `cv`, `links`, and `clear`, plus Up/Down command history.
+It stays hidden when JavaScript is disabled; the page remains fully readable.
+
+Edit `docs/javascripts/console.js` to add commands. The unlisted Easter eggs
+`thomson` and `offhours` are intentionally absent from help. All command content
+is public and inspectable in the source; never use this for private information.
